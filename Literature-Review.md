@@ -45,11 +45,17 @@ Artificial intelligence used in game development has become an indispensable sub
 # **6- References**
 
 [1] K. Salen and E. Zimmerman, Rules of Play: Game Design Fundamentals, vol. 1, MIT Press, 2004.
+
 [2] Marvin T. Chan, Christine W. Chan, and Craig Gelowitz, Development of a Car Racing Simulator Game Using Artificial Intelligence Techniques , Received 29 June 2015; Revised 30 September 2015; Accepted 8 October 2015.
+
 [3] FIFA 22:  https://www.ea.com/games/fifa/fifa-22.
+
 [4] J. DeNero and D. Klein, “Teaching Introductory Artificial Intelligence with Pac-Man,” http://www.aaai.org/ocs/index.php/EAAI/EAAI10/paper/viewFile/1954/2331.
+
 [5] Finite-State Machines: Theory and Implementation: https://gamedevelopment.tutsplus.com/tutorials/finite-state-machines-theory-and-implementation--gamedev-11867.
+
 [6] Unity Game Engine: https://en.wikipedia.org/wiki/Unity_(game_engine)
+
 [7] MonoDevelop: https://en.wikipedia.org/wiki/MonoDevelop
 
 
