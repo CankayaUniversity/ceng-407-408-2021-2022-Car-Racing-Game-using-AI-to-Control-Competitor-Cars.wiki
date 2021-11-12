@@ -1,5 +1,3 @@
-COMPUTER SCIENCE LITERATURE REVIEW REPORT
-
 # **Özet**
 
 Oyun geliştirme alanı büyüdükçe oyun severlerin de beklentileri arttı. Bu beklentiler sonucunda oyun geliştirenler kullanıcıların beklentilerini karşılamak için oyunlarda değişik teknikler kullanmaya başladılar. Tek oyunculu oyunlarda kullanıcıların oyundan aldıkları keyfin artması için oyun içinde bulunan rakiplerinin güçlendirilmesi yoluna başvurdular. Bu onlara, oynadıkları oyunu yapay zekaya karşı değil de gerçek bir oyuncuya karşı oynuyormuş gibi hissetmelerini sağladı. Oyun geliştiriciler oyunlarını hazırlarken yapay zekayı etkili bir biçimde kullanmaya başladılar. Bu yazıda, yapay zekanın bir araba yarışı oyununda nasıl çalıştığını değerlendirmek için geniş bilgisayar bilimi literatürünü araştırıyoruz. Bu konuyla alakalı makalelerden alıntılar yaparak konuyu detaylı bir şekilde inceleyeceğiz. 
