@@ -1,1 +1,18 @@
 Welcome to the ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars wiki!
+
+# **Advisor**
+
+[Dr. Instructor Serdar ARSLAN](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorSerdarARSLAN.html)
+
+# **Team Members**
+
+* Hasan Can Bayram
+* Ataberk Baran Sütcü
+* Umutcan Dansık
+
+# **Contents**
+
+* [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Literature-Review)
+
+
+
