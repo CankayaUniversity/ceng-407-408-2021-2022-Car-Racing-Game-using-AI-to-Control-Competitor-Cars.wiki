@@ -150,14 +150,14 @@ All cases for the user are given below.
 | **Summary**| The game is started by the user.  |
 |**Actor**| User |
 |**Precondition**|<li>The game must be downloaded to the computer.</li> <li>The game must have been opened before. </li>|
-|**Scenario**||
+|**Scenario**|<o> The user clicks to icon to open the program. </o> <o> Then clicks to the button "Play Game"  |
 |**Postcondition**||
 
 
 **Scenario 2: Select Map**
 
 | User Case Number| 2 |
-| :---: | :---: |
+| :---: | :--- |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
 |**Actor**||
@@ -170,7 +170,7 @@ All cases for the user are given below.
 **Scenario 3: Select Car**
 
 | User Case Number| 3 |
-| :---: | :---: |
+| :---: | :--- |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
 |**Actor**||
@@ -183,7 +183,7 @@ All cases for the user are given below.
 **Scenario 4: Play Again**
 
 | User Case Number| 4 |
-| :---: | :---: |
+| :---: | :--- |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
 |**Actor**||
@@ -196,7 +196,7 @@ All cases for the user are given below.
 **Scenario 5: Main Menu**
 
 | User Case Number| 5 |
-| :---: | :---: |
+| :---: | :--- |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
 |**Actor**||
