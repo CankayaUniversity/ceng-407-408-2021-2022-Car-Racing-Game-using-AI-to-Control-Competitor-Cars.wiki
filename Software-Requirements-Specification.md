@@ -158,12 +158,12 @@ All cases for the user are given below.
 
 | User Case Number| 2 |
 | :---: | :--- |
-| **Use Case Name**  | Play Game  |
-| **Summary**| Content Cell  |
-|**Actor**||
-|**Precondition**||
-|**Scenario**||
-|**Postcondition**||
+| **Use Case Name**  | Select Map  |
+| **Summary**| The map must be selected to play by the user. |
+|**Actor**|User|
+|**Precondition**| The game must be opened and the button "Play Game" must be clicked.|
+|**Scenario**|The user selects a map out of 2 maps, then clicks the button "Next".|
+|**Postcondition**| The scene of car selection comes.|
 
 
 
@@ -171,7 +171,7 @@ All cases for the user are given below.
 
 | User Case Number| 3 |
 | :---: | :--- |
-| **Use Case Name**  | Play Game  |
+| **Use Case Name**  | Select Car  |
 | **Summary**| Content Cell  |
 |**Actor**||
 |**Precondition**||
@@ -184,7 +184,7 @@ All cases for the user are given below.
 
 | User Case Number| 4 |
 | :---: | :--- |
-| **Use Case Name**  | Play Game  |
+| **Use Case Name**  | Play Again |
 | **Summary**| Content Cell  |
 |**Actor**||
 |**Precondition**||
@@ -197,7 +197,7 @@ All cases for the user are given below.
 
 | User Case Number| 5 |
 | :---: | :--- |
-| **Use Case Name**  | Play Game  |
+| **Use Case Name**  | Main Menu |
 | **Summary**| Content Cell  |
 |**Actor**||
 |**Precondition**||
