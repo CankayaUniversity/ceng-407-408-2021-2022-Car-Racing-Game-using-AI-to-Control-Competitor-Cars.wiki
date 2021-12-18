@@ -36,6 +36,12 @@ This document includes:
 * General information about the project.
 * Detailed explanation of the requirements.
 
+# Overall Description
+
+In this section we will go through the main features and requirements of the car racing game.
+
+## Product Perspective
+
 
 
 # References
