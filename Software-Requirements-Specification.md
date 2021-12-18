@@ -128,6 +128,18 @@ Estimated minimum system requirements:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/UseCase.png)
 
+### Use Cases
+
+All cases for the user are given below.
+
+
+| Use Case  | Description |
+| ------------- | ------------- |
+| Play Game  | The button to allow user to play the game. |
+| Select Map  | The scene that user should select his/her own map to want to play on.  |
+|Select Car| The scene that user should select the car to play with.|
+|Play Again| The canvas element/button that shows up when the game is over and ask user to if he/she wants to play again or not.|
+|Main Menu|The canvas element/button that shows up when the game is over and ask user to if he/she wants to leave the game and return to the main menu or not.|
 
 
 # References
