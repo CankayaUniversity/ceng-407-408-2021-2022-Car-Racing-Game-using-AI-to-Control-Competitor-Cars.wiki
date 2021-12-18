@@ -124,8 +124,9 @@ Estimated minimum system requirements:
 
 ## Functional Requirements
 
-**Use Case Diagram**
-* ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/UseCase.png)
+### Use Case Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/UseCase.png)
 
 
 
