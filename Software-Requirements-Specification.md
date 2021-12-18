@@ -19,12 +19,14 @@
 | TERM | DEFINATION |
 | --- | --- |
 | Artificial Intelligence | Artificial intelligence (AI) is intelligence demonstrated by machines, as opposed to natural intelligence displayed by animals including humans.[2] |
-| git diff | Show file differences that haven't been staged |
+| C# | C# is a general-purpose, multi-paradigm programming language. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines.[3]|
+| | |
 
 
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
 [2] Artificial Intelligence: https://en.wikipedia.org/wiki/Artificial_intelligence
+[3] C#: https://en.wikipedia.org/wiki/Artificial_intelligence
 
 
