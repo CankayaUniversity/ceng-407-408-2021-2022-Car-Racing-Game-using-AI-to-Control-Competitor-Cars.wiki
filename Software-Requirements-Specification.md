@@ -20,7 +20,10 @@
 | --- | --- |
 | Artificial Intelligence | Artificial intelligence (AI) is intelligence demonstrated by machines, as opposed to natural intelligence displayed by animals including humans.[2] |
 | C# | C# is a general-purpose, multi-paradigm programming language. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines.[3]|
-| | |
+|Unity |Unity is a cross-platform game engine with a built-in IDE developed by Unity Technologies.|
+|Asset |A Unity asset is an item that you can use in your game or Project.|
+|Canvas|The Canvas is a Game Object with a Canvas component on it, and all UI(User Interface) elements must be children of such a Canvas.| 
+
 
 
 # References
