@@ -84,12 +84,27 @@ In this section, we have specified the system requirements.
 
 **Environment Conditions:**
 
-After downloading the program, there is no need for an internet connection. The existing operating system is assumed to be windows.
+* After downloading the program, there is no need for an internet connection. The existing operating system is assumed to be windows.
 
 **Operating System:**
 
-The system must be supported by windows. The program must be installed on the computer.
+* The system must be supported by windows. The program must be installed on the computer.
 
+**Hardware:**
+
+Estimated minimum system requirements:
+
+* CPU: Pentium III or Athlon XP
+* CPU SPEED: 933 mhz
+* RAM: 256 MB
+* OS: Windows 98/98SE/ME/2000/XP
+* VIDEO CARD: AGP Video Card with 32 MB and a DirectX 8.1 compatible driver (GeForce2+ /Radeon 7500+)
+* TOTAL VIDEO RAM: 32 MB
+* 3D: Yes
+* HARDWARE T&L: Yes
+* DIRECTX VERSION: 8.1
+* SOUND CARD: Yes
+* FREE DISK SPACE: 2 GB
 
 # References
 
