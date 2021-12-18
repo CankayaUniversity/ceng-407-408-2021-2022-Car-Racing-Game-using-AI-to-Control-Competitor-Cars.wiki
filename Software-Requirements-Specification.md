@@ -149,14 +149,14 @@ All cases for the user are given below.
 | **Use Case Name**  | Play Game  |
 | **Summary**| The game is started by the user.  |
 |**Actor**| User |
-|**Precondition**|The game must be downloaded to the computer. The game must have been opened before.|
+|**Precondition**|<li>The game must be downloaded to the computer.</li> The game must have been opened before.|
 |**Scenario**||
 |**Postcondition**||
 
 
 **Scenario 2: Select Map**
 
-| User Case Number| 1 |
+| User Case Number| 2 |
 | :---: | :---: |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
@@ -169,7 +169,7 @@ All cases for the user are given below.
 
 **Scenario 3: Select Car**
 
-| User Case Number| 1 |
+| User Case Number| 3 |
 | :---: | :---: |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
@@ -182,7 +182,7 @@ All cases for the user are given below.
 
 **Scenario 4: Play Again**
 
-| User Case Number| 1 |
+| User Case Number| 4 |
 | :---: | :---: |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
@@ -195,7 +195,7 @@ All cases for the user are given below.
 
 **Scenario 5: Main Menu**
 
-| User Case Number| 1 |
+| User Case Number| 5 |
 | :---: | :---: |
 | **Use Case Name**  | Play Game  |
 | **Summary**| Content Cell  |
