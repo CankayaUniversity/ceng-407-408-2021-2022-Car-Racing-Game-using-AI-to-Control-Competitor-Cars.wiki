@@ -78,6 +78,16 @@ The objectives of the game are as follows.
 * Starts the game according to the selected map and car.
 * Directs AI cars.
 
+# Assumptions and Dependencies 
+
+In this section, we have specified the system requirements.
+
+**Environment Conditions:**
+
+After downloading the program, there is no need for an internet connection. The existing operating system is assumed to be windows.
+
+
+
 
 # References
 
