@@ -144,14 +144,14 @@ All cases for the user are given below.
 
 **Scenario 1: Play Game**
 
-| User Case Number| **1** |
+| User Case Number| 1 |
 | :---: | :---: |
-| Use Case Name  | Play Game  |
-| Summary  | Content Cell  |
-|Actor||
-|Precondition||
-|Scenario||
-|Postcondition||
+| **Use Case Name**  | Play Game  |
+| **Summary  **| Content Cell  |
+|**Actor**||
+|**Precondition**||
+|**Scenario**||
+|**Postcondition**||
 
 
 # References
