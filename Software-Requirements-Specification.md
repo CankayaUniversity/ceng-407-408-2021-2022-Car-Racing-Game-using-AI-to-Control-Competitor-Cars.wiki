@@ -126,8 +126,8 @@ Estimated minimum system requirements:
 
 **Use Case Diagram**
 
-![](file:///C:/Users/YosemiteSam/Desktop/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202021-12-18%20180917.png)
 
+![dsadsa](file:///C:/Users/YosemiteSam/Desktop/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202021-12-18%20180917.png)
 
 # References
 
