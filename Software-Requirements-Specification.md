@@ -204,6 +204,19 @@ All cases for the user are given below.
 |**Scenario**|The user decides whether he/she wants to leave the scene or not.|
 |**Postcondition**|A scene comes according to user's decision(Main Menu or Play Again).|
 
+## Non-Functional Requirements
+
+The non-functional parts of the project are listed below.
+
+
+### Software Quality Attributes
+
+| Software Quality Attributes |Defination |
+| ------------- | ------------- |
+| Learnability | The system is in a way that users can easily understand. |
+| Extensibility | New features and functions can be added to the system. |
+|Efficiency |Performance may increase depending on the qualities of the parts of the computer's hardware.|
+|Usability| The game can be played easily by users.|
 
 # References
 
