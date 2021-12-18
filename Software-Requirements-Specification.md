@@ -172,11 +172,11 @@ All cases for the user are given below.
 | User Case Number| 3 |
 | :---: | :--- |
 | **Use Case Name**  | Select Car  |
-| **Summary**| Content Cell  |
-|**Actor**||
-|**Precondition**||
-|**Scenario**||
-|**Postcondition**||
+| **Summary**| The car must be selected to play by the user.  |
+|**Actor**|User|
+|**Precondition**|The map must be selected before.|
+|**Scenario**|The user selects a car to play with.|
+|**Postcondition**|The scene of runway comes.|
 
 
 
@@ -185,11 +185,11 @@ All cases for the user are given below.
 | User Case Number| 4 |
 | :---: | :--- |
 | **Use Case Name**  | Play Again |
-| **Summary**| Content Cell  |
-|**Actor**||
-|**Precondition**||
-|**Scenario**||
-|**Postcondition**||
+| **Summary**| When the race is over, a canvas pops-up and offers to user to play the game again if he/she wants.   |
+|**Actor**|User|
+|**Precondition**|The race must be over.|
+|**Scenario**|The user decides whether he/she wants to play or not.|
+|**Postcondition**|A scene comes according to user's decision(Main Menu or Play Again).|
 
 
 
@@ -198,11 +198,11 @@ All cases for the user are given below.
 | User Case Number| 5 |
 | :---: | :--- |
 | **Use Case Name**  | Main Menu |
-| **Summary**| Content Cell  |
-|**Actor**||
-|**Precondition**||
-|**Scenario**||
-|**Postcondition**||
+| **Summary**|When the race is over, a canvas pops-up and offers to user to leave the race scene and go to the main menu if he/she wants.|
+|**Actor**|User|
+|**Precondition**|The race must be over.|
+|**Scenario**|The user decides whether he/she wants to leave the scene or not.|
+|**Postcondition**|A scene comes according to user's decision(Main Menu or Play Again).|
 
 
 # References
