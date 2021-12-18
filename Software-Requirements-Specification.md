@@ -14,6 +14,14 @@
 
 * The people we want this project to reach are people who like car racing games and want to compete against artificial intelligence. The game will be designed to appeal to all age ranges. Thanks to its user-friendly interface, people will enjoy playing the game without any difficulty from the moment they enter the game.
 
+## Definitions, Acronyms, and Abbreviations
+
+| TERM | DEFINATION |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
+
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
