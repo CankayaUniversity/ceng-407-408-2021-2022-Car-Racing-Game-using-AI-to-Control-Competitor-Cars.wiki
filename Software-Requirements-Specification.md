@@ -42,6 +42,7 @@ In this section we will go through the main features and requirements of the car
 
 ## Product Perspective
 
+* Our system includes only the software part. In our project, we will use artificial intelligence, which is a branch of computer science. We will use the C# programming language while using it. We will use Unity and Visual Studio throughout the development process. Where the models in Unity are insufficient, we will benefit from other sites. A computer is required for this project to run. We use UnityEngine and UnityEngine.UI libraries to include Unity in our project while working through Visual Studio. After downloading the game to your computer, there is no need for an internet connection.
 
 
 # References
