@@ -48,7 +48,12 @@ In this section we will go through the main features and requirements of the car
 
 ## Product Functions
 
-* 
+* Open Game: To open the game, you need to click on its icon on the desktop 2 times.
+* Play Game: When you click on the play the game button, it directs you to make a map selection.
+* Select Map: The scene where you will choose one of the 2 different maps you want to play.
+* Select Car: The scene where you can choose your car to play.
+* Play Again: It allows you to replay the map.
+* Main Menu: The button on the canvas that comes after the race is over. Allows you to return to the main menu.
 
 
 # References
