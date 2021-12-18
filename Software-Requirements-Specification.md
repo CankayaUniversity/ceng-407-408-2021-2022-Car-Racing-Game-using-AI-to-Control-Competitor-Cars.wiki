@@ -18,12 +18,13 @@
 
 | TERM | DEFINATION |
 | --- | --- |
-| git status | List all new or modified files |
+| Artificial Intelligence | Artificial intelligence (AI) is intelligence demonstrated by machines, as opposed to natural intelligence displayed by animals including humans.[2] |
 | git diff | Show file differences that haven't been staged |
 
 
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
+[2] Artificial Intelligence: https://en.wikipedia.org/wiki/Artificial_intelligence
 
 
