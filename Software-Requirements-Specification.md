@@ -124,6 +124,11 @@ Estimated minimum system requirements:
 
 ## Functional Requirements
 
+**Use Case Diagram**
+
+![](file:///C:/Users/YosemiteSam/Desktop/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC%202021-12-18%20180917.png)
+
+
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
