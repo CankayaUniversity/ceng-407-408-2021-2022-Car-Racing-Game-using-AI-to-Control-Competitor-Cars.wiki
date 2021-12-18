@@ -105,6 +105,10 @@ Estimated minimum system requirements:
 * DIRECTX VERSION: 8.1
 * FREE DISK SPACE: 2 GB
 
+**Software:**
+
+* No extra software is needed for the program to run.
+
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
