@@ -103,7 +103,6 @@ Estimated minimum system requirements:
 * 3D: Yes
 * HARDWARE T&L: Yes
 * DIRECTX VERSION: 8.1
-* SOUND CARD: Yes
 * FREE DISK SPACE: 2 GB
 
 # References
