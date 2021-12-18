@@ -101,7 +101,6 @@ Estimated minimum system requirements:
 * VIDEO CARD: AGP Video Card with 32 MB and a DirectX 8.1 compatible driver (GeForce2+ /Radeon 7500+)
 * TOTAL VIDEO RAM: 32 MB
 * 3D: Yes
-* HARDWARE T&L: Yes
 * DIRECTX VERSION: 8.1
 * FREE DISK SPACE: 2 GB
 
