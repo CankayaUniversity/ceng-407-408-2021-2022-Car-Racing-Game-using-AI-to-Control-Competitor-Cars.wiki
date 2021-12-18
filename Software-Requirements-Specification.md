@@ -48,7 +48,9 @@ In this section we will go through the main features and requirements of the car
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
+
 [2] Artificial Intelligence: https://en.wikipedia.org/wiki/Artificial_intelligence
+
 [3] C#: https://en.wikipedia.org/wiki/Artificial_intelligence
 
 
