@@ -69,6 +69,16 @@ The user is responsible for starting the game.
 * Selects car.
 * Directs the car by pressing inputs.
 
+**WASD Car Game**
+
+The objectives of the game are as follows.
+
+* Offers different map options after pressing play button.
+* Offers car options.
+* Starts the game according to the selected map and car.
+* Directs AI cars.
+
+
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
