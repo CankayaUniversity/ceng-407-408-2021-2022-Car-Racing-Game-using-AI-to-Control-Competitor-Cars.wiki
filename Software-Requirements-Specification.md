@@ -117,7 +117,9 @@ Estimated minimum system requirements:
 * The user interface will be in a style that people are used to and comfortable with. While doing this, we will develop our design by considering human computer interaction theories. The language of the application will be English. After entering the application, there will be sections where various choices are made. There is a pause button so that the user can stop the game at any time.
 
 
+**Software Interfaces**
 
+* We will use Unity 5.6.7 while preparing the software of the game. While developing the software, we develop it through Visual Studio and Unity. We will create the interface design manually with the canvases that Unity offers us.
 
 # References
 
