@@ -108,6 +108,17 @@ Estimated minimum system requirements:
 
 * No extra software is needed for the program to run.
 
+# Requirement Specification
+
+## Interface Requirements
+
+**User Interfaces**
+
+* The user interface will be in a style that people are used to and comfortable with. While doing this, we will develop our design by considering human computer interaction theories. The language of the application will be English. After entering the application, there will be sections where various choices are made. There is a pause button so that the user can stop the game at any time.
+
+
+
+
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
