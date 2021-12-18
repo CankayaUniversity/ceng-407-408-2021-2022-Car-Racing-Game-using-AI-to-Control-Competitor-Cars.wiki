@@ -86,7 +86,9 @@ In this section, we have specified the system requirements.
 
 After downloading the program, there is no need for an internet connection. The existing operating system is assumed to be windows.
 
+**Operating System:**
 
+The system must be supported by windows. The program must be installed on the computer.
 
 
 # References
