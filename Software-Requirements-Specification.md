@@ -134,7 +134,7 @@ All cases for the user are given below.
 
 
 | Use Case  | Description |
-| :---: | :---: |
+| :---: | :--- |
 | Play Game  | The button to allow user to play the game. |
 | Select Map  | The scene that user should select his/her own map to want to play on.  |
 |Select Car| The scene that user should select the car to play with.|
