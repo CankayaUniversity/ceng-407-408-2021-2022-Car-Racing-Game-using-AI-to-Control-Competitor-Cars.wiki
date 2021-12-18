@@ -150,8 +150,8 @@ All cases for the user are given below.
 | **Summary**| The game is started by the user.  |
 |**Actor**| User |
 |**Precondition**|<li>The game must be downloaded to the computer.</li> <li>The game must have been opened before. </li>|
-|**Scenario**|<o> The user clicks to icon to open the program. </o> <o> Then clicks to the button "Play Game"  |
-|**Postcondition**||
+|**Scenario**|<li> The user clicks to icon to open the program. </li> <li> Then clicks to the button "Play Game"</li>  |
+|**Postcondition**| The button directs you to the map selection.|
 
 
 **Scenario 2: Select Map**
