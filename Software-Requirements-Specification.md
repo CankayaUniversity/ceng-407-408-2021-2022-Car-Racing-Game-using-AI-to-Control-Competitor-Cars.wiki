@@ -55,6 +55,19 @@ In this section we will go through the main features and requirements of the car
 * **Play Again:** It allows you to replay the map.
 * **Main Menu:** The button on the canvas that comes after the race is over. Allows you to return to the main menu.
 
+## User Characteristics
+
+In this section actors of our project are listed.
+
+**User**
+
+The user is responsible for starting the game. 
+
+* Starts the game by clicking the icon.
+* Clicks the "Play Game" button.
+* Selects map.
+* Selects car.
+* Directs the car by pressing inputs.
 
 # References
 
