@@ -7,7 +7,7 @@
 
 ## Purpose of This Document
 
-* In this project, our purpose is to develop a car racing game with artificial intelligence using Unity, a game development platform. In this game, you will encounter strong opponents controlled by artificial intelligence and your purpose is to complete the runway before them. This SRS document contains the project requirements and software requirements specification for Car racing game using AI to control competitor cars. 
+* In this project, our purpose is to develop a car racing game with artificial intelligence using Unity, a game development platform. In this game, you will encounter strong opponents controlled by artificial intelligence and your purpose is to complete the runway before them. While doing the project, we will use the assets and external models provided by Unity. We will create scripts using object-oriented programming and with these scripts we will direct the models we have received from outside. This SRS document contains the project requirements and software requirements specification for car racing game using AI to control competitor cars. 
 
 
 # References
