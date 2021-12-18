@@ -10,6 +10,10 @@
 * In this project, our purpose is to develop a car racing game with artificial intelligence using Unity, a game development platform. In this game, you will encounter strong opponents controlled by artificial intelligence and your purpose is to complete the runway before them. While doing the project, we will use the assets and external models provided by Unity. We will create scripts using object-oriented programming and with these scripts we will direct the models we have received from outside. This SRS document contains the project requirements and software requirements specification for car racing game using AI to control competitor cars. 
 
 
+## Scope of This Project
+
+* The people we want this project to reach are people who like car racing games and want to compete against artificial intelligence. The game will be designed to appeal to all age ranges. Thanks to its user-friendly interface, people will enjoy playing the game without any difficulty from the moment they enter the game.
+
 # References
 
 [1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
