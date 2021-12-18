@@ -31,10 +31,10 @@
 # Overview
 
 This document includes:
-General information about the document.
-The goal of the project.
-General information about the project.
-Detailed explanation of the requirements.
+* General information about the document.
+* The goal of the project.
+* General information about the project.
+* Detailed explanation of the requirements.
 
 
 
