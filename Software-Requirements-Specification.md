@@ -27,6 +27,8 @@
 |Collider|Collider components define the shape of a GameObject.|
 |Texture|Textures are image or movie files that lay over or wrap around your GameObjects to give them a visual effect.|
 |Raycast |Raycast in Unity is a Physics function that projects a Ray into the scene, returning a boolean value if a target was successfully hit.|
+|Scene|Scenes are where you work with content in Unity. They are assets that contain all or part of a game or application.|
+
 
 ## Overview
 
@@ -43,6 +45,10 @@ In this section we will go through the main features and requirements of the car
 ## Product Perspective
 
 * Our system includes only the software part. In our project, we will use artificial intelligence, which is a branch of computer science. We will use the C# programming language while using it. We will use Unity and Visual Studio throughout the development process. Where the models in Unity are insufficient, we will benefit from other sites. A computer is required for this project to run. We use UnityEngine and UnityEngine.UI libraries to include Unity in our project while working through Visual Studio. After downloading the game to your computer, there is no need for an internet connection.
+
+## Product Functions
+
+* 
 
 
 # References
