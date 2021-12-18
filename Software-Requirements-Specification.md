@@ -149,7 +149,7 @@ All cases for the user are given below.
 | **Use Case Name**  | Play Game  |
 | **Summary**| The game is started by the user.  |
 |**Actor**| User |
-|**Precondition**| * The game must be downloaded to the computer. * The game must have been opened before.|
+|**Precondition**| *The game must be downloaded to the computer. *The game must have been opened before.|
 |**Scenario**||
 |**Postcondition**||
 
