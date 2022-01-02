@@ -25,3 +25,12 @@ This game project is a software that aims to compete against artificial intellig
 |Scene|Scenes are where you work with content in Unity. They are assets that contain all or part of a game or application.|
 
 ## 1.4-Overview
+
+This Software Design Description document includes:
+* General information about the document.
+* The goal of the project.
+* General information about the project.
+* Detailed explanation of the design approach.
+* Activity and sequence diagrams and the interfaces in the game.
+
+
