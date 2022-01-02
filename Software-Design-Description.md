@@ -42,6 +42,8 @@ This Software Design Description document includes:
 
 # User Interfaces
 
+## Main Menu
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainMenu.png)
 
 # References
