@@ -34,4 +34,8 @@ This Software Design Description document includes:
 * Activity and sequence diagrams and the interfaces in the game.
 
 
+# 2-Architecture Design
+
+## 2.1-Design Approach
+
 
