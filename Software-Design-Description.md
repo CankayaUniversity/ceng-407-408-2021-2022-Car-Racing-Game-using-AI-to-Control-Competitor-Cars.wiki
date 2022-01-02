@@ -36,7 +36,7 @@ This Software Design Description document includes:
 
 # Architecture Design
 
-## Design Approach
+## Class Diagram
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/diagram.jpg)
 
