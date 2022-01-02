@@ -38,7 +38,7 @@ This Software Design Description document includes:
 
 ## Design Approach
 
-
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/diagram.jpg)
 
 
 # References
