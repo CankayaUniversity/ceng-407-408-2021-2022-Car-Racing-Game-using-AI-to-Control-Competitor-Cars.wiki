@@ -50,6 +50,10 @@ This Software Design Description document includes:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carSelection.png)
 
+## 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/duringGame.png)
+
 # References
 
 [1] Artificial Intelligence: https://en.wikipedia.org/wiki/Artificial_intelligence
