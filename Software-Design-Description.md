@@ -10,3 +10,15 @@ This game project is a software that aims to compete against artificial intellig
 
 ## 1.3-Glossary
 
+| TERM | DEFINATION |
+| --- | --- |
+| Artificial Intelligence | Artificial intelligence (AI) is intelligence demonstrated by machines, as opposed to natural intelligence displayed by animals including humans.[2] |
+| C# | C# is a general-purpose, multi-paradigm programming language. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines.[3]|
+|Unity |Unity is a cross-platform game engine with a built-in IDE developed by Unity Technologies.|
+|Asset |A Unity asset is an item that you can use in your game or Project.|
+|Canvas|The Canvas is a Game Object with a Canvas component on it, and all UI(User Interface) elements must be children of such a Canvas.| 
+|Rigidbody|Rigidbodies are components that allow a GameObject to react to real-time physics.|
+|Collider|Collider components define the shape of a GameObject.|
+|Texture|Textures are image or movie files that lay over or wrap around your GameObjects to give them a visual effect.|
+|Raycast |Raycast in Unity is a Physics function that projects a Ray into the scene, returning a boolean value if a target was successfully hit.|
+|Scene|Scenes are where you work with content in Unity. They are assets that contain all or part of a game or application.|
