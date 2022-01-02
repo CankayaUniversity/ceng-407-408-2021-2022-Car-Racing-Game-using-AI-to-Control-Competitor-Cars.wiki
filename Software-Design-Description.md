@@ -1,14 +1,14 @@
-# 1-Introduction
+# Introduction
 
-## 1.1-Purpose
+## Purpose
 
 This document (SDD) covers the design details of a car racing  game project against artificial intelligence. The purpose of this document is to help people who will implement the project.
 
-## 1.2-Scope
+## Scope
 
 This game project is a software that aims to compete against artificial intelligence by choosing different cars and different maps. This system will be designed for people who love to play games and more specifically car racing games. The game will be designed to appeal to all age groups. The main purpose is to give people a realistic gaming experience. For this purpose, strengthened artificial intelligence tools are used. The game consists of a main menu at the first entry. Then you will see the map and car selection screens. After the selections are made, the game will start the race by bringing random opponents from a group of cars according to your choices.
 
-## 1.3-Glossary
+## Glossary
 
 | TERM | DEFINATION |
 | --- | --- |
@@ -24,7 +24,7 @@ This game project is a software that aims to compete against artificial intellig
 |Raycast |Raycast in Unity is a Physics function that projects a Ray into the scene, returning a boolean value if a target was successfully hit.|
 |Scene|Scenes are where you work with content in Unity. They are assets that contain all or part of a game or application.|
 
-## 1.4-Overview
+## Overview
 
 This Software Design Description document includes:
 * General information about the document.
@@ -34,8 +34,17 @@ This Software Design Description document includes:
 * Activity and sequence diagrams and the interfaces in the game.
 
 
-# 2-Architecture Design
+# Architecture Design
 
-## 2.1-Design Approach
+## Design Approach
 
 
+
+
+# References
+
+[1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
+
+[2] Artificial Intelligence: https://en.wikipedia.org/wiki/Artificial_intelligence
+
+[3] C#: https://en.wikipedia.org/wiki/Artificial_intelligence
