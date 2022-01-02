@@ -23,3 +23,5 @@ This game project is a software that aims to compete against artificial intellig
 |Texture|Textures are image or movie files that lay over or wrap around your GameObjects to give them a visual effect.|
 |Raycast |Raycast in Unity is a Physics function that projects a Ray into the scene, returning a boolean value if a target was successfully hit.|
 |Scene|Scenes are where you work with content in Unity. They are assets that contain all or part of a game or application.|
+
+## 1.4-Overview
