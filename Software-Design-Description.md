@@ -13,8 +13,8 @@ This game project is a software that aims to compete against artificial intellig
 | TERM | DEFINATION |
 | --- | --- |
 |SDD|Software Design Description|
-| Artificial Intelligence | Artificial intelligence (AI) is intelligence demonstrated by machines, as opposed to natural intelligence displayed by animals including humans.[2] |
-| C# | C# is a general-purpose, multi-paradigm programming language. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines.[3]|
+| Artificial Intelligence | Artificial intelligence (AI) is intelligence demonstrated by machines, as opposed to natural intelligence displayed by animals including humans.[1] |
+| C# | C# is a general-purpose, multi-paradigm programming language. C# encompasses static typing, strong typing, lexically scoped, imperative, declarative, functional, generic, object-oriented (class-based), and component-oriented programming disciplines.[2]|
 |Unity |Unity is a cross-platform game engine with a built-in IDE developed by Unity Technologies.|
 |Asset |A Unity asset is an item that you can use in your game or Project.|
 |Canvas|The Canvas is a Game Object with a Canvas component on it, and all UI(User Interface) elements must be children of such a Canvas.| 
@@ -43,8 +43,6 @@ This Software Design Description document includes:
 
 # References
 
-[1] Racing game: https://tr.wikipedia.org/wiki/Yar%C4%B1%C5%9F_oyunu
+[1] Artificial Intelligence: https://en.wikipedia.org/wiki/Artificial_intelligence
 
-[2] Artificial Intelligence: https://en.wikipedia.org/wiki/Artificial_intelligence
-
-[3] C#: https://en.wikipedia.org/wiki/Artificial_intelligence
+[2] C#: https://en.wikipedia.org/wiki/Artificial_intelligence
