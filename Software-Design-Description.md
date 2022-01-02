@@ -50,7 +50,7 @@ This Software Design Description document includes:
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carSelection.png)
 
-## 
+## Race Start Scene
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/duringGame.png)
 
