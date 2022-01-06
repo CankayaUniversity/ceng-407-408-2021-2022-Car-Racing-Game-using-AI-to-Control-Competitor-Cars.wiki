@@ -20,7 +20,7 @@ Welcome to the ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Compet
 
 * [Project Webpage](https://wasdcarracing.wixsite.com/website)
 
-* [Software Design Description]()
+* [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Design-Description)
 
 * [Project Report / Project Tracking Form]()
 
