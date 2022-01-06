@@ -76,9 +76,11 @@ If the user goes against the given route, he will encounter this error scene.
 
 ## Camera Switch Example
 
-
+Below, the image shows the camera look 3 of the game.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/inside.png)
+
+Users have different camera look options to choose from. This is one of them.
 
 # References
 
