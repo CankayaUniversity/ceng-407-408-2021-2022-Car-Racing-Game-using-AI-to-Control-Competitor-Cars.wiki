@@ -42,6 +42,8 @@ This Software Design Description document includes:
 
 ## Use Case Diagram
 
+The main form of the use-case diagram is as follows. The detailed version is explained in the SRS document.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/UseCase.png)
 
 # User Interfaces
