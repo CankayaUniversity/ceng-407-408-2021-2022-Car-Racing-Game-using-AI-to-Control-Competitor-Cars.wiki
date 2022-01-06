@@ -44,7 +44,7 @@ This Software Design Description document includes:
 
 ## Main Menu
 
-Below, the image show the mein menu of the game.
+Below, the image show the main menu of the game.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainMenu.png)
 
