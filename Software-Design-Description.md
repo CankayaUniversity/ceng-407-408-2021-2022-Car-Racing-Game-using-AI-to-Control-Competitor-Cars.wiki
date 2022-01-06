@@ -31,7 +31,7 @@ This Software Design Description document includes:
 * The goal of the project.
 * General information about the project.
 * Detailed explanation of the design approach.
-* Class diagram and the interfaces in the game.
+* Diagrams and the interfaces in the game.
 
 
 # Architecture Design
