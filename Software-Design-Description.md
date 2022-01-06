@@ -31,7 +31,7 @@ This Software Design Description document includes:
 * The goal of the project.
 * General information about the project.
 * Detailed explanation of the design approach.
-* Activity and sequence diagrams and the interfaces in the game.
+* Class diagram and the interfaces in the game.
 
 
 # Architecture Design
@@ -44,7 +44,11 @@ This Software Design Description document includes:
 
 ## Main Menu
 
+Below, the image show the mein menu of the game.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainMenu.png)
+
+
 
 ## Car Selection
 
