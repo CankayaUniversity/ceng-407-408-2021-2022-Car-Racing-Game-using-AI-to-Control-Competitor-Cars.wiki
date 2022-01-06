@@ -46,6 +46,8 @@ The main form of the use-case diagram is as follows. The detailed version is exp
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/UseCase.png)
 
+First, the user starts the game by clicking on the game icon. After the user starts the game, the main menu appears. If the user wants to play the game, s/he clicks the play button and the map selection scene appears. After selecting the desired map, the game directs the user to the car selection scene. After the desired car is selected, the race begins.
+
 # User Interfaces
 
 ## Main Menu
