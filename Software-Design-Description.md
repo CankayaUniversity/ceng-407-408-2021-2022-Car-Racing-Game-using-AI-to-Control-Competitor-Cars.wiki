@@ -44,25 +44,39 @@ This Software Design Description document includes:
 
 ## Main Menu
 
-Below, the image show the main menu of the game.
+Below, the image shows the main menu of the game.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainMenu.png)
 
-
+The user encounters this menu after starting the game. The menu allows the player to start or exit the game.
 
 ## Car Selection
 
+Below, the image shows the car selection scene of the game.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carSelection.png)
+
+The user encounters this scene after clicking the "start" button from the main menu. Here s/he can start the game by choosing the car s/he wants.
 
 ## Race Start Scene
 
+Below, the image shows the scene at the beginning of the race scene of the game.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/duringGame.png)
+
+After the user selects the desired car and map, he/she encounters this screen. After the countdown, the race begins.
 
 ## Wrong Way Warning
 
+Below, the image shows "the user's car going wrong way" of the race scene of the game.
+
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/wrongWay.png)
 
+If the user goes against the given route, he will encounter this error scene.
+
 ## Camera Switch Example
+
+
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/inside.png)
 
