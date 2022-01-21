@@ -119,7 +119,7 @@ Estimated minimum system requirements:
 
 **Software Interfaces**
 
-* We will use Unity 5.6.7 while preparing the software of the game. While developing the software, we develop it through Visual Studio and Unity. We will create the interface design manually with the canvases that Unity offers us.
+* We will use Unity 2019.4.1 while preparing the software of the game. While developing the software, we develop it through Visual Studio and Unity. We will create the interface design manually with the canvases that Unity offers us.
 
 
 ## Functional Requirements
