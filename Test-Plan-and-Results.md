@@ -1,5 +1,14 @@
 # Introduction
 
+## Version Control
+
+
+| Version No | Description of Changes | Date |
+| ------------- | ------------- | -------------|
+| 1.0  | First Version  | 13 May, 2022 |
+
+
+
 ## Overview
 
 In this test plan, the car racing game WASD will be tested.
