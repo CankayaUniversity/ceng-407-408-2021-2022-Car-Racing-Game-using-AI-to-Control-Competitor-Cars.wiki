@@ -62,7 +62,7 @@ The user encounters this menu after starting the game. The menu allows the playe
 
 Below, the image shows the car selection scene of the game.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carSelection.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carselect.png)
 
 The user encounters this scene after clicking the "start" button from the main menu. Here s/he can start the game by choosing the car s/he wants.
 
