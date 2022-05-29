@@ -17,7 +17,17 @@ In this test plan, the car racing game WASD will be tested.
 
 This document contains the test plan of the use cases. In this document, we have provided information on how our test criteria will be and how we will apply them.
 
-# The features that should be tested
+## Terminology
+
+
+| Term | Definition |
+| ------------- | 
+| TP  |Test Plan |
+| SRS  |Software Requirements Specification |
+| SDD  |Software Design Document |
+
+
+# The features to be tested
 
 In this section, we will provide general information about the features to be tested.
 
@@ -57,6 +67,10 @@ It allows the user to move the car.
 
 It allows the user to pause the game or return to the main menu screen.
 
+
+# Item Pass / Fail Criteria
+
+## Exit Criteria
 
 
 
