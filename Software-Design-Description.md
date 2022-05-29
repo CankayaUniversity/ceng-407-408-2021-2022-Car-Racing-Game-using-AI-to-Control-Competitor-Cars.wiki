@@ -54,7 +54,7 @@ First, the user starts the game by clicking on the game icon. After the user sta
 
 Below, the image shows the main menu of the game.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainMenu.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainmenu.png)
 
 The user encounters this menu after starting the game. The menu allows the player to start or exit the game.
 
