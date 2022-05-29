@@ -70,7 +70,7 @@ The user encounters this scene after clicking the "start" button from the main m
 
 Below, the image shows the scene at the beginning of the race scene of the game.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/duringGame.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/countdown.png)
 
 After the user selects the desired car and map, he/she encounters this screen. After the countdown, the race begins.
 
@@ -78,7 +78,7 @@ After the user selects the desired car and map, he/she encounters this screen. A
 
 Below, the image shows "the user's car going wrong way" of the race scene of the game.
 
-![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/wrongWay.png)
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/wrongway.png)
 
 If the user goes against the given route, he will encounter this error scene.
 
