@@ -81,7 +81,9 @@ It allows the user to pause the game or return to the main menu screen.
 
 # References
 
+[SRS](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Requirements-Specification)
 
+[SDD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Design-Description)
 
 
 
