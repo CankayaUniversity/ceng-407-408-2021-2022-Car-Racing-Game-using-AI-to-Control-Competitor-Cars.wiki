@@ -55,7 +55,7 @@ It allows the user to switch to the map selection screen.
 
 It allows the user to choose the map they want to play.
 
-## 2.7 Start Button (ST)
+## 2.7 Start Button (STA)
 
 It allows the user to switch to the racing screen.
 
@@ -101,33 +101,89 @@ It allows users to start the game.
 
 It switches to the screen that allows users to change some features according to themselves.
 
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| ST.BTN.01  | 2.2 | L | Click the button to set the options.|
+
+
 ## Quit Button (QT.BTN)
 
 It allows to close the game.
+
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| QT.BTN.01  | 2.3 | L | Click the button to close the game.|
+
 
 ## Right-Left Switch Buttons (RLS.BTN)
 
 It allows the user to change the car.
 
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| RLS.BTN.01  | 2.4 | M | Click the button to switch cars.|
+
+
 ## Continue Button (CNT.BTN)
 
 It allows the user to switch to the map selection screen.
+
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| CNT.BTN.01  | 2.5 | H | Click the button to pass the scene of map selection.|
+
 
 ## Map Selection Button (MPS.BTN)
 
 It allows the user to choose the map they want to play.
 
-## Start Button (ST.BTN)
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| MPS.BTN.01  | 2.6 | H | Click the button to select the map.|
+
+
+## Start Button (STA.BTN)
 
 It allows the user to switch to the racing screen.
+
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| STA.BTN.01  | 2.7 | H | Click the button to start the game.|
+
 
 ## Move Buttons (MV.BTN)
 
 It allows the user to move the car.
 
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| MV.BTN.01  | 2.8 | H | Click the button(s) to manage the direction of the car.|
+
+
 ## Pause Button (PS.BTN)
 
 It allows the user to pause the game or return to the main menu screen.
+
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| PS.BTN  | 2.9 | L | Click the button to pause the game.|
+
 
 # Detailed Test Cases
 
