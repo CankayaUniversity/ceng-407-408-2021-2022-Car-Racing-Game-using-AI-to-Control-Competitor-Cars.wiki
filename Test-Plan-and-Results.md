@@ -70,7 +70,14 @@ It allows the user to pause the game or return to the main menu screen.
 
 # Item Pass / Fail Criteria
 
-## Exit Criteria
+## Exit Criteria 
+
+● 100% of the test cases are executed
+
+● 90% of the test cases passed
+
+● All High and Medium Priority test cases passed
+
 
 
 
