@@ -1,6 +1,6 @@
-# Introduction
+# 1. Introduction
 
-## Version Control
+## 1.1 Version Control
 
 
 | Version No | Description of Changes | Date |
@@ -9,15 +9,15 @@
 
 
 
-## Overview
+## 1.2 Overview
 
 In this test plan, the car racing game WASD will be tested.
 
-## Scope
+## 1.3 Scope
 
 This document contains the test plan of the use cases. In this document, we have provided information on how our test criteria will be and how we will apply them.
 
-## Terminology
+## 1.4 Terminology
 
 
 | Term | Definition |
@@ -27,13 +27,75 @@ This document contains the test plan of the use cases. In this document, we have
 | SDD  |Software Design Document |
 
 
-# The features to be tested
+# 2. The features to be tested
 
 In this section, we will provide general information about the features to be tested.
+
+## 2.1 Play Button (PL)
+
+It allows users to start the game.
+
+## 2.2 Settings Button (ST)
+
+It switches to the screen that allows users to change some features according to themselves.
+
+## 2.3 Quit Button (QT)
+
+It allows to close the game.
+
+## 2.4 Right-Left Switch Buttons (RLS)
+
+It allows the user to change the car.
+
+## 2.5 Continue Button (CNT)
+
+It allows the user to switch to the map selection screen.
+
+## 2.6 Map Selection Button (MPS)
+
+It allows the user to choose the map they want to play.
+
+## 2.7 Start Button (ST)
+
+It allows the user to switch to the racing screen.
+
+## 2.8 Move Buttons (MV)
+
+It allows the user to move the car.
+
+## 2.9 Pause Button (PS)
+
+It allows the user to pause the game or return to the main menu screen.
+
+
+# 3. Item Pass / Fail Criteria
+
+## 3.1 Exit Criteria 
+
+● 100% of the test cases are executed
+
+● 90% of the test cases passed
+
+● All High and Medium Priority test cases passed
+
+
+# 4. References
+
+[1] CENG408_GROUP20_SRS, MAY 12, 2022. Available: https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Requirements-Specification
+
+[2] CENG408_GROUP20_SDD, MAY 15, 2022. Available: https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Design-Description
+
+# 5. Test Design Specifications
 
 ## Play Button (PL.BTN)
 
 It allows users to start the game.
+
+## Test Cases
+
+| TC ID | Requirements | Priority | Scenario Description |
+| ------------- | ------------- | ------------- | ------------- |
+| PL.BTN.01  | 2.1 | H | Click the button to play.|
 
 ## Settings Button (ST.BTN)
 
@@ -67,24 +129,7 @@ It allows the user to move the car.
 
 It allows the user to pause the game or return to the main menu screen.
 
-
-# Item Pass / Fail Criteria
-
-## Exit Criteria 
-
-● 100% of the test cases are executed
-
-● 90% of the test cases passed
-
-● All High and Medium Priority test cases passed
-
-
-# References
-
-[1] CENG408_GROUP20_SRS, MAY 12, 2022. Available: https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Requirements-Specification
-
-[2] CENG408_GROUP20_SDD, MAY 15, 2022. Available: https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Design-Description
-
+# Detailed Test Cases
 
 
 
