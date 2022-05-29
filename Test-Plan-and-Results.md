@@ -21,7 +21,7 @@ This document contains the test plan of the use cases. In this document, we have
 
 
 | Term | Definition |
-| ------------- | 
+| ------------- | -------------|
 | TP  |Test Plan |
 | SRS  |Software Requirements Specification |
 | SDD  |Software Design Document |
