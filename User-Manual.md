@@ -16,5 +16,5 @@ This is the map seleciton scene. After users select their car, they can make a d
 
 This is an image in game. User can make their car move with W,A,S,D. Space for brake, Left Shift for nitro, Q for open/close front lights and V for different camera options.
 
-Also a mini-map is shown at the top-right corner which shows user the where the cars are.
+Also a mini-map is shown at the top-right corner which shows user the where the cars are. At bottom-left, users can see a nitro bar which fills up with time and can be usable when it is 100% and finally the image is seen at the bottom-right where user can see his speed and gear.
 
