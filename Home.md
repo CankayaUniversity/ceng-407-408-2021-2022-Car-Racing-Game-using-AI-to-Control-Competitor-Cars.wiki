@@ -22,5 +22,5 @@ Welcome to the ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Compet
 
 * [Software Design Description](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/wiki/Software-Design-Description)
 
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/Report.pdf)
+* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/new%20report.pdf)
 
