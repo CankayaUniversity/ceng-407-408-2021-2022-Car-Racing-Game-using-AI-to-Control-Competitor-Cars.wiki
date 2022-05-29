@@ -2,7 +2,19 @@
 
 ![a](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainmenu.png)
 
-WASD Car Racing Game's main menu view is shown above. There are three options which user can select. Play button let users pass to the scene which is car select scene. Settings button has sound option in it and user can sound up or down. In quit button, game closes. 
+WASD Car Racing Game's main menu view is shown above. There are three options which user can select. Play button let users pass to the scene which is car selection scene. Settings button has sound option in it and user can sound up or down. In quit button, game closes. 
 
 ![b](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carselect.png)
+
+This is the car selection scene. User can make his decision to play a car with. Every car has its special qualities.
+
+![c]()
+
+This is the map seleciton scene. After users select their car, they can make a decision between 2 map options to play on.
+
+![d](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/ingame.png)
+
+This is an image in game. User can make their car move with W,A,S,D. Space for brake, Left Shift for nitro, Q for open/close front lights and V for different camera options.
+
+Also a mini-map is shown at the top-right corner which shows user the where the cars are.
 
