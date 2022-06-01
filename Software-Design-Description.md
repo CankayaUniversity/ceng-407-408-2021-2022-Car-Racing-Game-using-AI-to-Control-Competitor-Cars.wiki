@@ -66,6 +66,11 @@ Below, the image shows the car selection scene of the game.
 
 The user encounters this scene after clicking the "start" button from the main menu. Here s/he can start the game by choosing the car s/he wants.
 
+## Map Selection Scene
+
+ Below, the image shows the scene of map selection of the game.
+
+
 ## Race Start Scene
 
 Below, the image shows the scene at the beginning of the race scene of the game.
