@@ -185,7 +185,7 @@ It allows the user to pause the game or return to the main menu screen.
 | PS.BTN  | 2.9 | L | Click the button to pause the game.|
 
 
-# Detailed Test Cases
+## Detailed Test Cases
 
 | Cases | All |
 | ------------- | ------------- |
