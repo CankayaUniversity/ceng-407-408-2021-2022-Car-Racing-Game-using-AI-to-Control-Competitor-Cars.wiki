@@ -187,6 +187,14 @@ It allows the user to pause the game or return to the main menu screen.
 
 # Detailed Test Cases
 
+| TC ID | PL.BTN.01 |
+| ------------- | ------------- |
+| Purpose | Start to play the game |
+| Requirements | 2.1 |
+| Priority | H |
+| Estimated Time Needed | 1 Minute |
+| Dependency | Open the game |
+| Procedure | <li> Click the play button. </li> <li> Select a car. </li> <li> Select a map. </li> <li> Click the start button. </li> <li> Wait for the countdown. </li>|
 
 
 
