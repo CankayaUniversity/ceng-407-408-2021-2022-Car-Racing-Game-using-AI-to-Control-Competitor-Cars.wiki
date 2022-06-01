@@ -1,17 +1,20 @@
 # WASD Car Racing Game User' s Manual
-### Main Menu
+### 1 - Main Menu
 ![a](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/mainmenu.png)
 
 WASD Car Racing Game's main menu view is shown above. There are three options which user can select. Play button let users pass to the scene which is car selection scene. Settings button has sound option in it and user can sound up or down. In quit button, game closes. 
 
+### 2 - Car Selection
 ![b](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carselect.png)
 
 This is the car selection scene. User can make his decision to play a car with. Every car has its special qualities.
 
+### 3 - Map Selection
 ![c]()
 
 This is the map seleciton scene. After users select their car, they can make a decision between 2 map options to play on.
 
+### 4 - In Game
 ![d](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/ingame.png)
 
 This is an image in game. User can make their car move with W,A,S,D. Space for brake, Left Shift for nitro, Q for open/close front lights and V for different camera options.
