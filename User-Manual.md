@@ -10,7 +10,7 @@ WASD Car Racing Game's main menu view is shown above. There are three options wh
 This is the car selection scene. User can make his decision to play a car with. Every car has its special qualities.
 
 ### 3 - Map Selection
-![c]()
+![c](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/chooseMap.png)
 
 This is the map seleciton scene. After users select their car, they can make a decision between 2 map options to play on.
 
