@@ -187,10 +187,10 @@ It allows the user to pause the game or return to the main menu screen.
 
 # Detailed Test Cases
 
-| TC ID | PL.BTN.01 |
+| Cases | All |
 | ------------- | ------------- |
 | Purpose | Start to play the game |
-| Requirements | 2.1 |
+| Requirements | 2.1 - 2.9 |
 | Priority | H |
 | Estimated Time Needed | 1 Minute |
 | Dependency | Open the game |
