@@ -70,6 +70,8 @@ The user encounters this scene after clicking the "start" button from the main m
 
  Below, the image shows the scene of map selection of the game.
 
+![map_select](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/chooseMap.png)
+
 
 ## Race Start Scene
 
