@@ -64,13 +64,15 @@ Below, the image shows the car selection scene of the game.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/carselect.png)
 
-The user encounters this scene after clicking the "start" button from the main menu. Here s/he can start the game by choosing the car s/he wants.
+The user encounters this scene after clicking the "Play" button from the main menu. Here s/he can pass the map selection scene after choosing the car s/he wants.
 
 ## Map Selection Scene
 
- Below, the image shows the scene of map selection of the game.
+Below, the image shows the scene of map selection of the game.
 
 ![map_select](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Car-Racing-Game-using-AI-to-Control-Competitor-Cars/blob/main/chooseMap.png)
+
+The user encounters this scene after selecting the car. Here s/he can start the game by choosing the map s/he wants.
 
 
 ## Race Start Scene
