@@ -195,6 +195,7 @@ It allows the user to pause the game or return to the main menu screen.
 | Estimated Time Needed | 1 Minute |
 | Dependency | Open the game |
 | Procedure | <li> Click the play button. </li> <li> Select a car. </li> <li> Select a map. </li> <li> Click the start button. </li> <li> Wait for the countdown. </li>|
+| Cleanup | Quit the game |
 
 
 
